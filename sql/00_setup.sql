@@ -1,0 +1,11 @@
+SELECT current_catalog(), current_schema();
+
+CREATE SCHEMA IF NOT EXISTS landing;
+CREATE SCHEMA IF NOT EXISTS silver;
+CREATE SCHEMA IF NOT EXISTS bronze;
+CREATE SCHEMA IF NOT EXISTS gold;
+
+USE landing;
+
+CREATE VOLUME IF NOT EXISTS raw;
+

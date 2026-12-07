@@ -1,3 +1,22 @@
+# Project-specific
+
+# Local downloads: files land here before being uploaded to the volume
+data/
+
+# Raw data must never be committed, wherever it ends up
+*.zip
+*.csv
+*.gz
+*.parquet
+
+# Databricks CLI profile with host and token
+.databrickscfg
+
+# Local state created by Databricks Asset Bundles on deploy
+.databricks/
+
+#################################################################################################
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
