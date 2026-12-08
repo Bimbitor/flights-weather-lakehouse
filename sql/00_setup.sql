@@ -1,11 +1,5 @@
-SELECT current_catalog(), current_schema();
-
-CREATE SCHEMA IF NOT EXISTS landing;
-CREATE SCHEMA IF NOT EXISTS silver;
-CREATE SCHEMA IF NOT EXISTS bronze;
-CREATE SCHEMA IF NOT EXISTS gold;
-
-USE landing;
-
-CREATE VOLUME IF NOT EXISTS raw;
-
+CREATE SCHEMA IF NOT EXISTS workspace.landing;
+CREATE SCHEMA IF NOT EXISTS workspace.bronze;
+CREATE SCHEMA IF NOT EXISTS workspace.silver;
+CREATE SCHEMA IF NOT EXISTS workspace.gold;
+CREATE VOLUME IF NOT EXISTS workspace.landing.raw;
