@@ -1,0 +1,12 @@
+# Local environment for this repo (runs on your PC, Python 3.14).
+# Install: pip install -r requirements.txt
+# Not used on Databricks: serverless compute already ships PySpark and its own libraries.
+
+# Ingestion (notebooks/01_landing_bts.ipynb)
+requests==2.34.2
+urllib3==2.8.0
+databricks-sdk==0.174.0
+
+# Exploration and local notebooks
+pandas==3.1.2
+ipykernel==7.4.0
