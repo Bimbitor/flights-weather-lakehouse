@@ -6,7 +6,7 @@ Cada entrada tiene la decisión, la alternativa descartada, el motivo y sus cons
 
 **Fecha:** 2026-12-06
 
-**Decisión:** las fuentes se descargan en el PC con el notebook `notebooks/01_landing_bts.ipynb` y se suben al volumen `workspace.landing.raw` con el SDK de Databricks para Python, que usa el mismo perfil OAuth de la CLI.
+**Decisión:** las fuentes se descargan en el PC con el notebook `notebooks/00_landing_bts.ipynb` y se suben al volumen `workspace.landing.raw` con el SDK de Databricks para Python, que usa el mismo perfil OAuth de la CLI.
 
 **Alternativa descartada:** descargar las fuentes directamente desde un notebook en Databricks.
 

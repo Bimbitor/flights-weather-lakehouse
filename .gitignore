@@ -1,7 +1,7 @@
 # Project-specific
 
 # Local downloads: files land here before being uploaded to the volume
-data/
+data/bts/
 
 # Raw data must never be committed, wherever it ends up
 *.zip
